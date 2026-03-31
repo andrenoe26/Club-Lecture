@@ -1,0 +1,92 @@
+/* coté admin*/
+.bg_evenblock{
+    display: flex;
+    justify-content: center;
+}
+
+.even_block{
+    width: 20rem;
+    height: 22rem;
+     background: linear-gradient(135deg, #38332e, #120b06);
+    border-radius: 10px;
+    position: relative;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    top: 5rem;
+    right: 24rem;
+    margin-bottom: 3rem;;
+}
+
+.even_block img{
+    width: 20rem;
+    height: 11rem;
+    position: relative;
+    right: 0px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+
+.modifier{
+    background: linear-gradient(135deg, #171513, #181513);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 15px;
+    position: absolute;
+    bottom: 8rem;
+    width: 10rem;
+    right: 5rem;
+    padding:5px 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.modifier:hover{
+   transform: scale(1.05); /* agrandit de 5% */
+}
+
+h3{
+ position: absolute;
+ bottom: 5rem;
+ left: 1rem;
+}
+.desc{
+    position: absolute;
+    top: 15rem;
+    right: 1rem; 
+}
+.date{
+    position: absolute;
+    bottom: 0rem;
+    right: 2rem;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.lieu2{
+    position: absolute;
+    top: 19rem;
+    left: 1rem;
+    font-weight: 500;
+    font-size: 14px;
+}
+/*Fin coté admin*/
+
+/* coté client*/
+
+h2{
+    position: absolute;
+    right: 47rem;
+}
+.participer{
+   background-color: rgb(56, 56, 56);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 8rem;
+    width: 15rem;
+    right: 2.5rem;
+    padding:5px 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.participer:hover{
+   transform: scale(1.05); /* agrandit de 5% */
+}

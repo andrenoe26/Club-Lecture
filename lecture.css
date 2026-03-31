@@ -1,0 +1,104 @@
+*{
+    
+    align-items: center;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+nav{
+ display: flex;
+ justify-content: center;
+ background-color: rgb(69, 68, 68);
+ border-radius: 10px;
+ padding: 5px;
+ position: relative;
+ width: 70rem;
+ z-index: 10;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin-right: 20rem;
+}
+
+ a{
+    text-decoration: none;
+    color: white;
+    border: 1 solid black;
+    padding: 5px;
+    font-weight: 500;
+ }
+
+ /*profile section*/
+
+.profile{
+   display: flex;
+   align-items: center;
+   gap: 5px;
+   margin-left: 3rem;
+ }
+ img{
+    width: 30px;
+    height: 30px;
+ }
+
+ .menu_btn{
+   margin-top: 5px;
+ }
+
+ 
+.nav_links{
+        opacity: 0;
+        background-color: rgb(69, 68, 68);
+        position: absolute;
+        left: 57.4rem;
+        top: -10rem;
+        visibility: hidden;
+        flex-direction: column;
+        transform: translateY(0%);
+        transition: all 0.4s ease-in;
+        border-bottom: 4px solid grey;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        padding-bottom: 5rem;
+        padding: 24px;
+        padding-left: 1px;
+        padding-right: 1px;
+        width: 200px;
+        z-index: 5;
+    }
+
+    .nav_links a {
+       margin-bottom: -25px;
+       padding: 5px;
+       display: flex;
+       align-items: center;
+      
+    }
+    
+     .open{
+       opacity: 5;
+       visibility: visible;
+       transform: translateY(-150%);
+       left: 57.4rem;
+       top: 16.5rem;
+       pointer-events: auto;
+       border-bottom: 4px solid rgb(163, 155, 155);
+       padding: 24px;
+       padding-left: 1px;
+       padding-right: 1px;
+       padding-bottom: 4rem;
+       z-index: 5;
+    }
+     .open a{
+       position: relative;
+       margin-bottom: -25px;
+       padding: 5px;
+       display: flex;
+       align-items: center; 
+    }
+    

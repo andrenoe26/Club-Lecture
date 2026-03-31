@@ -1,0 +1,270 @@
+
+
+/* style pour block evenement */
+body{
+    position: relative;
+}
+
+.fa-croix{
+position: relative;
+left: 15rem;
+bottom: 3.5rem;
+cursor: pointer;
+}
+
+.blockeven_bg{
+    z-index: 10;
+    display: none;
+    bottom: 0rem;
+    right: -1rem;
+    height: 100vh;
+    width: 100vw;
+    background: rgba(255, 255, 255, 0.2); /* couleur blanche semi-transparente */
+    backdrop-filter: blur(10px); /* flou de ce qui est derrière */
+    color: #fff;
+    position: fixed;
+}
+.blockeven{
+    width: 28rem;
+    padding-top: 0.8px;
+    border-radius: 15px;
+    padding-right: 6rem;
+    background: linear-gradient(160deg, #1f1d1d, #1f1809);
+    padding-bottom: 5px;
+    top: 2rem;
+    left: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    display: none;
+     position: fixed;
+    
+}
+.ajout_even{
+    width: 28rem;
+    border-radius: 15px;
+    padding-right: 6rem;
+    background-color: rgb(255, 255, 255);
+    padding-bottom: 5px;
+    position: relative;
+    bottom: 2rem;
+    display:block;
+   
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  bottom: 2rem;
+  left: 1rem;
+  color: rgb(180, 176, 176);
+
+}
+
+input{
+   
+    border: none;
+    border: 1px solid rgb(162, 160, 160);
+    background-color: #3a3a3d;
+    color: white;
+    border-radius: 17px;
+    width: 10rem;
+    height: 2.3rem;
+    padding: 5px;
+    margin-top: 5px;
+    border: none;
+}
+
+.page_input{
+position: relative;
+right: 6rem;
+}
+
+.coverpath{
+    height:2rem;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+    position: relative;
+    width: 20rem;
+    right: rem;
+}
+
+select{
+     border: none;
+      border: 1px solid rgb(162, 160, 160);
+    background-color: #3a3a3d;
+    color: white;
+     border-radius: 15px;
+     width: 25rem;
+     height: 2rem;
+     margin-left: 3rem;  
+     padding: 5px;
+}
+.other_input{
+     border: 1px solid rgb(162, 160, 160);
+    background-color: #3a3a3d;
+    color: white;
+     width: 25rem;
+     height: 2.3rem;
+     margin-left: 3rem;  
+     margin-top: -2rem;
+     margin-bottom:1.5rem ;
+     border: none;
+}
+
+.livres_input{
+  margin-top: -2rem;
+  margin-bottom: 1.6rem;
+
+}
+textarea{
+    border: none;
+     border: 1px solid rgb(162, 160, 160);
+    background-color: #3a3a3d;
+    color: white;
+    border-radius: 17px;
+    margin-left: 3rem;  
+    margin-top: 1.5rem;
+    width: 25rem;
+    height: 3rem;
+    padding: 5px;
+}
+
+/* label*/
+
+.titre{
+    position: relative;
+    bottom:1rem;
+    right: 7rem;
+}
+
+.auteur{
+     position: relative;
+    bottom:1rem;
+    right: 9rem;
+}
+
+.desc{
+     position: relative;
+    bottom:1rem;
+    right: 8rem;
+}
+
+.couvert{
+     position: relative;
+    right: 6rem;
+}
+
+.page{
+     position: relative;
+    top: 1rem;
+    right: 8rem;
+}
+
+/* label fin*/
+.datetime{
+    display: flex;
+    gap: 0.5rem;
+    margin-right: 3.5rem;
+}
+
+
+.btn_even{
+    background: linear-gradient(135deg, #171513, #181513);
+    color: black;
+    width: 25rem;
+    height: 2.5rem;
+    border-radius: 17px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.4s ease-in;
+    position: relative;
+    top: 20px;
+    left: 2rem;
+}
+
+.btn_even:hover{
+    color: rgb(255, 254, 254);
+    background-color: black;
+}
+
+.block{
+    margin-top: 2rem;
+    position: relative;
+}
+
+.conditions{
+    display: flex;
+    gap: 5px;
+    position: relative;   
+}
+
+.checkbox{
+    width: 15px;
+    height: 15px;
+    position: relative;
+    bottom: 15px;
+}
+
+span{
+    font-size: 15px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.p_block{
+    margin-bottom: 2rem;
+    font-weight: 700;
+    position: relative;
+    right: 6rem;
+    top: rem;
+    color: white;
+}
+
+.secondspan{
+    font-weight: 500;
+}
+
+.ligne{
+    position: relative;
+    left: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid rgb(207, 204, 204);
+    width: 27.6rem;
+}
+/*Fin style pour block evenement */
+
+.ajouter_even {
+    background: linear-gradient(135deg, #38332e, #341f11);
+    border-radius: 10px;
+    width: 15rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    right: 27rem;
+    top: 2rem;
+    cursor: pointer;
+    transition: all 0.4s ease-in;
+  
+
+  transition: all 0.3s ease;
+    
+}
+
+.ajouter_even:hover{
+      transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 140, 66, 0.8);
+    
+}
+
+
+.ajouter_even p{
+    font-weight: 600;
+    color: white;
+     
+}
